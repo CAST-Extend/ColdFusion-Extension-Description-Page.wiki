@@ -658,9 +658,9 @@
       </thead>
       <tbody>
         <tr>
-          <td> </td>
-          <td> </td>
-          <td> </td>
+          <td>2.2.1</td>
+          <td>16-APR-2017</td>
+          <td>Fixes to the CSS sql and ADG Metrics xml</td>
         </tr>
         <tr>
           <td> </td>
