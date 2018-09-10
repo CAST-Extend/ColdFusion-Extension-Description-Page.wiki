@@ -68,7 +68,7 @@
     <h1>4. Installation instructions</h1>
     <p>Please refer to the CAST Standard documentation for installation instructions for AIP Extensions - use the Extension Downloader for that purpose</p>
     <h1>5. Packaging, delivering and analyzing your source code</h1>
-<table class="wrapped">
+    <table class="wrapped">
       <thead>
         <tr>
           <th>
@@ -95,8 +95,6 @@
         </tr>
       </tbody>
     </table>
-
-
     <h1>6. What results can you expect?</h1>
     <p>
       <span>Once the analysis/snapshot generation has completed, you can view the results in the normal manner. The following </span>
