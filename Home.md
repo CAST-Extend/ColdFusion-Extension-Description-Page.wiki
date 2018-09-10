@@ -161,14 +161,6 @@
         <tr>
           <td>Call from CFInvoke to CFFunction or CFQuery</td>
           <td>Call Link</td>
-          <td> </td>
-          <td>
-            <div class="content-wrapper">
-              <ac:image>
-                <ri:attachment ri:filename="image2015-10-14 17:45:56.png"/>
-              </ac:image>
-            </div>
-          </td>
         </tr>
         <tr>
           <td>
@@ -177,38 +169,10 @@
           <td>
             <span>Link to function inside component should be unique to function based on component and function name</span>
           </td>
-          <td> </td>
-          <td>
-            <div class="content-wrapper">
-              <ac:image>
-                <ri:attachment ri:filename="image2015-10-14 17:47:34.png"/>
-              </ac:image>
-            </div>
-          </td>
         </tr>
         <tr>
-          <td colspan="1">ColdFusion Template to ColdFusion Function</td>
-          <td colspan="1"> </td>
-          <td colspan="1"> </td>
-          <td colspan="1">
-            <div class="content-wrapper">
-              <ac:image>
-                <ri:attachment ri:filename="image2015-10-14 17:51:18.png"/>
-              </ac:image>
-            </div>
-          </td>
-        </tr>
-        <tr>
-          <td colspan="1">ColdFusion Function to ColdFusion Query</td>
-          <td colspan="1"> </td>
-          <td colspan="1"> </td>
-          <td colspan="1">
-            <div class="content-wrapper">
-              <ac:image>
-                <ri:attachment ri:filename="image2015-10-14 17:53:27.png"/>
-              </ac:image>
-            </div>
-          </td>
+          <td colspan="1">Call link from CFfunction to CFquery or CFFile or CFFTP or CFhttp</td>
+          <td colspan="1"> Call Link</td>
         </tr>
       </tbody>
     </table>
