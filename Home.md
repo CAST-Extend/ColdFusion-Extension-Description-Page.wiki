@@ -102,7 +102,16 @@
               </ac:image>
             </div>
           </td>
-         
+          <td>ColdFusion Form</td>
+        </tr>
+        <tr>
+          <td>
+            <div class="content-wrapper">
+              <ac:image ac:thumbnail="true" ac:width="32">
+                <ri:attachment ri:filename="image2015-10-12 17:45:42.png"/>
+              </ac:image>
+            </div>
+          </td>
           <td>
             <p>ColdFusion Function</p>
           </td>
@@ -115,7 +124,7 @@
               </ac:image>
             </div>
           </td>
-          
+          <td colspan="1">ColdFusion IF statement</td>
         </tr>
         <tr>
           <td colspan="1">
@@ -135,7 +144,7 @@
               </ac:image>
             </div>
           </td>
-        
+          <td colspan="1">ColdFusion Script</td>
         </tr>
         <tr>
           <td colspan="1">
@@ -165,7 +174,7 @@
               </ac:image>
             </div>
           </td>
-          
+          <td colspan="1">ColdFusion Transaction</td>
         </tr>
         <tr>
           <td colspan="1">
@@ -175,14 +184,20 @@
               </ac:image>
             </div>
           </td>
-         
+          <td colspan="1">JFunction</td>
         </tr>
-       
+        <tr>
+          <td colspan="1"> </td>
+          <td colspan="1">ColdFusion Execute</td>
+        </tr>
         <tr>
           <td colspan="1"> </td>
           <td colspan="1">ColdFusion MailSend</td>
         </tr>
-        
+        <tr>
+          <td colspan="1"> </td>
+          <td colspan="1">ColdFusion Fuse Action</td>
+        </tr>
       </tbody>
     </table>
     <p> </p>
