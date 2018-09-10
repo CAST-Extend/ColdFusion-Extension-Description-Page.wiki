@@ -98,16 +98,6 @@
           <td>
             <div class="content-wrapper">
               <ac:image ac:thumbnail="true" ac:width="32">
-                <ri:attachment ri:filename="image2015-10-12 17:37:59.png"/>
-              </ac:image>
-            </div>
-          </td>
-          <td>ColdFusion Form</td>
-        </tr>
-        <tr>
-          <td>
-            <div class="content-wrapper">
-              <ac:image ac:thumbnail="true" ac:width="32">
                 <ri:attachment ri:filename="image2015-10-12 17:45:42.png"/>
               </ac:image>
             </div>
