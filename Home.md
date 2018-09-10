@@ -398,44 +398,12 @@
         <tr>
           <td>XXX</td>
           <td>
-            <strong>61024: Programming Practices - Structuredness</strong>
-          </td>
-        </tr>
-        <tr>
-          <td>2351720</td>
-          <td>ColdFusion: Avoid Break in loops</td>
-        </tr>
-      </tbody>
-    </table>
-    <table class="wrapped">
-      <tbody>
-        <tr>
-          <td>XXX</td>
-          <td>
-            <strong>66069: Programming Practices - Unexpected Behavior</strong>
-          </td>
-        </tr>
-        <tr>
-          <td>2351760</td>
-          <td>ColdFusion: Avoid missing cfdefaultcase in cfswitch construct</td>
-        </tr>
-      </tbody>
-    </table>
-    <table class="wrapped">
-      <tbody>
-        <tr>
-          <td>XXX</td>
-          <td>
             <strong>61022: Volume - Number of Components</strong>
           </td>
         </tr>
         <tr>
           <td>2351860</td>
           <td>ColdFusion: Avoid Templates with more than X Functions</td>
-        </tr>
-        <tr>
-          <td>2351862</td>
-          <td>ColdFusion: Avoid Templates with more than X Scripts</td>
         </tr>
       </tbody>
     </table>
@@ -450,10 +418,6 @@
         <tr>
           <td>2351880</td>
           <td>ColdFusion: Avoid Functions with more then XX Lines of Code</td>
-        </tr>
-        <tr>
-          <td>2351882</td>
-          <td>ColdFusion: Avoid Scripts with more then XX Lines of Code</td>
         </tr>
         <tr>
           <td>2351884</td>
@@ -495,9 +459,9 @@
           <td>Fixes to the CSS sql and ADG Metrics xml</td>
         </tr>
         <tr>
-          <td> </td>
-          <td> </td>
-          <td> </td>
+          <td>3.0.0</td>
+          <td>10-Sept-2018 </td>
+          <td>automatically manage the links between the internal ColdFusion objects and links to database or writing to file or sending email/ftp</td>
         </tr>
       </tbody>
     </table>
