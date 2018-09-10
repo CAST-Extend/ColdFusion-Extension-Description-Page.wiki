@@ -120,26 +120,6 @@
           <td colspan="1">
             <div class="content-wrapper">
               <ac:image ac:thumbnail="true" ac:width="32">
-                <ri:attachment ri:filename="image2015-10-12 17:46:52.png"/>
-              </ac:image>
-            </div>
-          </td>
-          <td colspan="1">ColdFusion Script</td>
-        </tr>
-        <tr>
-          <td colspan="1">
-            <div class="content-wrapper">
-              <ac:image ac:thumbnail="true" ac:width="32">
-                <ri:attachment ri:filename="image2015-10-12 17:45:42.png"/>
-              </ac:image>
-            </div>
-          </td>
-          <td colspan="1">ColdFusion Stored Procedure</td>
-        </tr>
-        <tr>
-          <td colspan="1">
-            <div class="content-wrapper">
-              <ac:image ac:thumbnail="true" ac:width="32">
                 <ri:attachment ri:filename="image2015-10-12 17:44:46.png"/>
               </ac:image>
             </div>
@@ -147,36 +127,24 @@
           <td colspan="1">ColdFusion Template</td>
         </tr>
         <tr>
-          <td colspan="1">
-            <div class="content-wrapper">
-              <ac:image ac:thumbnail="true" ac:width="32">
-                <ri:attachment ri:filename="image2015-10-12 17:45:15.png"/>
-              </ac:image>
-            </div>
-          </td>
-          <td colspan="1">ColdFusion Transaction</td>
-        </tr>
-        <tr>
-          <td colspan="1">
-            <div class="content-wrapper">
-              <ac:image ac:thumbnail="true" ac:width="32">
-                <ri:attachment ri:filename="image2015-10-12 17:45:42.png"/>
-              </ac:image>
-            </div>
-          </td>
-          <td colspan="1">JFunction</td>
-        </tr>
-        <tr>
-          <td colspan="1"> </td>
-          <td colspan="1">ColdFusion Execute</td>
-        </tr>
-        <tr>
           <td colspan="1"> </td>
           <td colspan="1">ColdFusion MailSend</td>
         </tr>
-        <tr>
+		<tr>
           <td colspan="1"> </td>
-          <td colspan="1">ColdFusion Fuse Action</td>
+          <td colspan="1">ColdFusion Invoke</td>
+        </tr>
+		<tr>
+          <td colspan="1"> </td>
+          <td colspan="1">ColdFusion File</td>
+        </tr>
+		<tr>
+          <td colspan="1"> </td>
+          <td colspan="1">ColdFusion FTP</td>
+        </tr>
+		<tr>
+          <td colspan="1"> </td>
+          <td colspan="1">ColdFusion Http</td>
         </tr>
       </tbody>
     </table>
