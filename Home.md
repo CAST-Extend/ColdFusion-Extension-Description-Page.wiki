@@ -194,14 +194,6 @@
           <td>ColdFusion: Avoid Functions with a high Fan-in</td>
         </tr>
         <tr>
-          <td>2351124</td>
-          <td>ColdFusion: Avoid Scripts with a high Fan-out</td>
-        </tr>
-        <tr>
-          <td>2351126</td>
-          <td>ColdFusion: Avoid Scripts with a high Fan-in</td>
-        </tr>
-        <tr>
           <td>2351128</td>
           <td>ColdFusion: Avoid Templates with a high Fan-out</td>
         </tr>
