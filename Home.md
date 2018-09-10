@@ -110,16 +110,6 @@
           <td colspan="1">
             <div class="content-wrapper">
               <ac:image ac:thumbnail="true" ac:width="32">
-                <ri:attachment ri:filename="image2015-10-12 17:46:25.png"/>
-              </ac:image>
-            </div>
-          </td>
-          <td colspan="1">ColdFusion IF statement</td>
-        </tr>
-        <tr>
-          <td colspan="1">
-            <div class="content-wrapper">
-              <ac:image ac:thumbnail="true" ac:width="32">
                 <ri:attachment ri:filename="image2015-10-12 17:45:42.png"/>
               </ac:image>
             </div>
