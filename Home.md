@@ -230,10 +230,6 @@
           <td>ColdFusion: Avoid Functions with high Cyclomatic Complexity</td>
         </tr>
         <tr>
-          <td>2351182</td>
-          <td>ColdFusion: Avoid Scripts with high Cyclomatic Complexity</td>
-        </tr>
-        <tr>
           <td>2351184</td>
           <td>ColdFusion: Avoid Templates with high Cyclomatic Complexity</td>
         </tr>
@@ -262,10 +258,6 @@
           </td>
         </tr>
         <tr>
-          <td>2351320</td>
-          <td>ColdFusion: Avoid unreferenced Scripts</td>
-        </tr>
-        <tr>
           <td>2351322</td>
           <td>ColdFusion: Avoid unreferenced Functions</td>
         </tr>
@@ -284,10 +276,6 @@
           </td>
         </tr>
         <tr>
-          <td>2351380</td>
-          <td>ColdFusion: Naming convention on Script</td>
-        </tr>
-        <tr>
           <td>2351382</td>
           <td>ColdFusion: Naming convention on Function</td>
         </tr>
@@ -298,10 +286,6 @@
         <tr>
           <td>2351386</td>
           <td>ColdFusion: Naming convention on Template</td>
-        </tr>
-        <tr>
-          <td>2351388</td>
-          <td>ColdFusion: Naming convention on Form</td>
         </tr>
       </tbody>
     </table>
@@ -316,10 +300,6 @@
         <tr>
           <td>2351420</td>
           <td>ColdFusion: Avoid code lines longer than 80 characters in Functions</td>
-        </tr>
-        <tr>
-          <td>2351422</td>
-          <td>ColdFusion: Avoid code lines longer than 80 characters in Scripts</td>
         </tr>
         <tr>
           <td>2351424</td>
@@ -342,14 +322,6 @@
         <tr>
           <td>2351442</td>
           <td>ColdFusion: Avoid Functions with a low comment/code ratio</td>
-        </tr>
-        <tr>
-          <td>2351444</td>
-          <td>ColdFusion: Avoid undocumented Scripts</td>
-        </tr>
-        <tr>
-          <td>2351446</td>
-          <td>ColdFusion: Avoid Scripts with a low comment/code ratio</td>
         </tr>
         <tr>
           <td>2351448</td>
@@ -376,36 +348,6 @@
         <tr>
           <td>2351462</td>
           <td>ColdFusion: Avoid instanciation in loop</td>
-        </tr>
-      </tbody>
-    </table>
-    <table class="wrapped">
-      <tbody>
-        <tr>
-          <td>XXX</td>
-          <td>
-            <strong>61018: Efficiency - Memory, Network and Disk Space Management</strong>
-          </td>
-        </tr>
-        <tr>
-          <td>
-            <span style="color: rgb(192,192,192);">2351480</span>
-          </td>
-          <td>
-            <span style="color: rgb(192,192,192);">ColdFusion: Always Use Application.cfm and OnRequestEnd.cfm</span>
-          </td>
-        </tr>
-        <tr>
-          <td>2351482</td>
-          <td>ColdFusion: Avoid using cffile for file access</td>
-        </tr>
-        <tr>
-          <td>2351484</td>
-          <td>ColdFusion: Avoid using cfdump without IsDebugMode</td>
-        </tr>
-        <tr>
-          <td>2351486</td>
-          <td>ColdFusion: Avoid using inline-IF (IIF)</td>
         </tr>
       </tbody>
     </table>
