@@ -157,12 +157,10 @@
             <span style="color: rgb(0,0,0);">Source</span>
           </th>
           <th>Link type</th>
-          <th>Target</th>
-          <th>Example</th>
         </tr>
         <tr>
-          <td>ColdFusion Function</td>
-          <td>BelongsTo Link</td>
+          <td>Call from CFInvoke to CFFunction or CFQuery</td>
+          <td>Call Link</td>
           <td> </td>
           <td>
             <div class="content-wrapper">
@@ -184,18 +182,6 @@
             <div class="content-wrapper">
               <ac:image>
                 <ri:attachment ri:filename="image2015-10-14 17:47:34.png"/>
-              </ac:image>
-            </div>
-          </td>
-        </tr>
-        <tr>
-          <td> </td>
-          <td> </td>
-          <td> </td>
-          <td>
-            <div class="content-wrapper">
-              <ac:image>
-                <ri:attachment ri:filename="image2015-10-14 17:49:16.png"/>
               </ac:image>
             </div>
           </td>
