@@ -174,10 +174,10 @@
         </tr>
         <tr>
           <td>
-            <span>ColdFusion IF statement</span>
+            <span>CFTemplate to CFComponent using CFFunction</span>
           </td>
           <td>
-            <span>BelongsTo Link</span>
+            <span>Link to function inside component should be unique to function based on component and function name</span>
           </td>
           <td> </td>
           <td>
