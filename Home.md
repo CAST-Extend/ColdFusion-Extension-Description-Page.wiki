@@ -431,9 +431,7 @@
     </p>
     <h1>8. Analysis strategy</h1>
     <p>
-      <ac:link>
-        <ri:page ri:content-title="ColdFusion Analysis Configurations"/>
-      </ac:link>
+	<span>&lt;&lt;-	AIA should create manually an AU&gt;&gt;</span>
     </p>
     <p> </p>
     <h1>9. Extension versioning</h1>
