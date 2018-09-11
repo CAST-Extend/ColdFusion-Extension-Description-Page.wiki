@@ -68,7 +68,33 @@
     <h1>4. Installation instructions</h1>
     <p>Please refer to the CAST Standard documentation for installation instructions for AIP Extensions - use the Extension Downloader for that purpose</p>
     <h1>5. Packaging, delivering and analyzing your source code</h1>
-    <p>No specific steps involved in handling ColdFusion files for analysis.</p>
+    <table class="wrapped">
+      <thead>
+        <tr>
+          <th>
+            <div class="tablesorter-header-inner">Source code type</div>
+          </th>
+          <th>
+            <div class="tablesorter-header-inner">Required extension</div>
+          </th>
+          <th>
+            <div class="tablesorter-header-inner">comments</div>
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>ColdFusion template file</td>
+          <td>*.cfm;*.cfml</td>
+          <td>CF Markup Language</td>
+        </tr>
+        <tr>
+          <td>ColdFusion Components file</td>
+          <td>*.cfc</td>
+          <td>Must be delivered if exists.</td>
+        </tr>
+      </tbody>
+    </table>
     <h1>6. What results can you expect?</h1>
     <p>
       <span>Once the analysis/snapshot generation has completed, you can view the results in the normal manner. The following </span>
