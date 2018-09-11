@@ -29,7 +29,7 @@
           </th>
         </tr>
         <tr>
-          <td colspan="1">8.xx</td>
+          <td colspan="1">7.3.x</td>
           <td colspan="1">
             <ac:emoticon ac:name="tick"/>
           </td>
@@ -68,33 +68,7 @@
     <h1>4. Installation instructions</h1>
     <p>Please refer to the CAST Standard documentation for installation instructions for AIP Extensions - use the Extension Downloader for that purpose</p>
     <h1>5. Packaging, delivering and analyzing your source code</h1>
-    <table class="wrapped">
-      <thead>
-        <tr>
-          <th>
-            <div class="tablesorter-header-inner">Source code type</div>
-          </th>
-          <th>
-            <div class="tablesorter-header-inner">Required extension</div>
-          </th>
-          <th>
-            <div class="tablesorter-header-inner">comments</div>
-          </th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>ColdFusion template file</td>
-          <td>*.cfm;*.cfml</td>
-          <td>CF Markup Language</td>
-        </tr>
-        <tr>
-          <td>ColdFusion Components file</td>
-          <td>*.cfc</td>
-          <td>Must be delivered if exists.</td>
-        </tr>
-      </tbody>
-    </table>
+    <p>No specific steps involved in handling ColdFusion files for analysis.</p>
     <h1>6. What results can you expect?</h1>
     <p>
       <span>Once the analysis/snapshot generation has completed, you can view the results in the normal manner. The following </span>
@@ -455,10 +429,13 @@
     <p>
       <span>&lt;&lt;TO ADD&gt;&gt;</span>
     </p>
-    <h1>7. Analysis strategy</h1>
+    <h1>8. Analysis strategy</h1>
     <p>
-      <span>&lt;&lt;TO ADD&gt;&gt;</span>
+      <ac:link>
+        <ri:page ri:content-title="ColdFusion Analysis Configurations"/>
+      </ac:link>
     </p>
+    <p> </p>
     <h1>9. Extension versioning</h1>
     <p> </p>
     <table class="wrapped">
