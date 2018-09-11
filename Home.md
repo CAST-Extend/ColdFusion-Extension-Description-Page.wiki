@@ -159,7 +159,11 @@
           <th>Link type</th>
         </tr>
         <tr>
-          <td>Call from CFInvoke to CFFunction or CFQuery</td>
+          <td>Call from CFInvoke to CFFunction</td>
+          <td>Call Link</td>
+        </tr>
+		<tr>
+          <td>Call from CFInvoke to CFQuery</td>
           <td>Call Link</td>
         </tr>
         <tr>
@@ -171,7 +175,19 @@
           </td>
         </tr>
         <tr>
-          <td colspan="1">Call link from CFfunction to CFquery or CFFile or CFFTP or CFhttp</td>
+          <td colspan="1">Call link from CFfunction to CFquery</td>
+          <td colspan="1"> Call Link</td>
+        </tr
+		<tr>
+          <td colspan="1">Call link from CFfunction to CFFile</td>
+          <td colspan="1"> Call Link</td>
+        </tr>
+		<tr>
+          <td colspan="1">Call link from CFfunction to CFFTP</td>
+          <td colspan="1"> Call Link</td>
+        </tr>
+		<tr>
+          <td colspan="1">Call link from CFfunction to CFhttp</td>
           <td colspan="1"> Call Link</td>
         </tr>
       </tbody>
