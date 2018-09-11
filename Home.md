@@ -432,6 +432,10 @@
     <h1>8. Analysis strategy</h1>
     <p>
 	<span>-	AIA should create manually an AU</span>
+	<span>-	Upon analysis, there are 2 logs to look at : 
+				Universal Analyzer log
+				Application extensions log
+	</span>
     </p>
     <p> </p>
     <h1>9. Extension versioning</h1>
