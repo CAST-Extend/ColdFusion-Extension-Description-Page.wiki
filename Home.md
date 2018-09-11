@@ -435,8 +435,13 @@
 	</p>
 	<p>
 	<span>-	Upon analysis, there are 2 logs to look at : 
-			Universal Analyzer log
-			Application extensions log
+	</span>
+	<p>
+			1. Universal Analyzer log
+	</p>
+	<p>
+			2. Application extensions log
+	</p>
 	</span>
     </p>
     <p> </p>
