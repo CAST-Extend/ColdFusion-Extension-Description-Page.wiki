@@ -29,7 +29,7 @@
           </th>
         </tr>
         <tr>
-          <td colspan="1">7.3.x</td>
+          <td colspan="1">8.x</td>
           <td colspan="1">
             <ac:emoticon ac:name="tick"/>
           </td>
