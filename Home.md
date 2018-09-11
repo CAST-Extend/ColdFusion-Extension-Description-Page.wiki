@@ -457,7 +457,7 @@
     </p>
     <h1>8. Analysis strategy</h1>
     <p>
-      -	AIA should create manually an AU
+      AIA should create manually an AU
      
     </p>
     <p> </p>
