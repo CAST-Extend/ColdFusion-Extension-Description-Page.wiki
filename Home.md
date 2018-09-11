@@ -431,7 +431,7 @@
     </p>
     <h1>8. Analysis strategy</h1>
     <p>
-	<span>&lt;&lt;-	AIA should create manually an AU&gt;&gt;</span>
+	<span>-	AIA should create manually an AU</span>
     </p>
     <p> </p>
     <h1>9. Extension versioning</h1>
