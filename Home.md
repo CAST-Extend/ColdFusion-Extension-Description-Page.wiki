@@ -149,7 +149,7 @@
       </tbody>
     </table>
     <p> </p>
-    <h2>6.2 Links</h2>
+    <h2>6.2 Internal Links between ColdFusion Objects</h2>
     <table class="wrapped">
       <tbody>
         <tr>
@@ -192,7 +192,38 @@
         </tr>
       </tbody>
     </table>
-    <h2>6.3 Quality Rules</h2>
+	<h2>6.3 External Links between ColdFusion To DataBase</h2>
+    <table class="wrapped">
+      <tbody>
+        <tr>
+          <th>
+            <span style="color: rgb(0,0,0);">Source</span>
+          </th>
+          <th>Link type</th>
+        </tr>
+        <tr>
+          <td>Call from CFQuery to Database table</td>
+          <td>US Link</td>
+        </tr>
+		<tr>
+          <td>Calls using schema and table using cfupdate</td>
+          <td>Call Link</td>
+        </tr>
+        <tr>
+          <td>
+            Calls using schema and table using cfInsert
+          </td>
+          <td>
+            Call Link
+          </td>
+        </tr>
+        <tr>
+          <td colspan="1">Calls using cfstoredprod</td>
+          <td colspan="1"> Call Link</td>
+        </tr
+      </tbody>
+    </table>
+    <h2>6.4 Quality Rules</h2>
     <table class="wrapped">
       <tbody>
         <tr>
