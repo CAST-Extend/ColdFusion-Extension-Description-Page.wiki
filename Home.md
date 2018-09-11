@@ -457,9 +457,13 @@
     </p>
     <h1>8. Analysis strategy</h1>
     <p>
-      <ac:link>
-        <ri:page ri:content-title="ColdFusion Analysis Configurations"/>
-      </ac:link>
+      -	AIA should create manually an AU
+      - Upon analysis, there are 2 logs to look at : 
+          Universal Analyzer log
+          Application extensions log
+
+
+
     </p>
     <p> </p>
     <h1>9. Extension versioning</h1>
