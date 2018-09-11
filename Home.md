@@ -456,10 +456,32 @@
       <span>&lt;&lt;TO ADD&gt;&gt;</span>
     </p>
     <h1>8. Analysis strategy</h1>
-    <p>
-      AIA should create manually an AU
-     
-    </p>
+    <p> </p>
+	<table class="wrapped">
+      <thead>
+        <tr>
+          <th>
+            <div class="tablesorter-header-inner">AIA should create manually an AU </div>
+          </th>
+          <th>
+            <div class="tablesorter-header-inner">-	Upon analysis, there are 2 logs to look at </div>
+          </th>
+          
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td></td>
+          <td>Universal Analyzer log</td>
+          
+        </tr>
+        <tr>
+          <td></td>
+          <td>Application extensions log </td>
+          
+        </tr>
+      </tbody>
+    </table>
     <p> </p>
     <h1>9. Extension versioning</h1>
     <p> </p>
