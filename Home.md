@@ -545,17 +545,17 @@ The extension is published under GNU LGPL v3 open source license
         </tr>
         <tr>
           <td>3.0.0</td>
-          <td>10-Decm-2018 </td>
+          <td>10-Sept-2018 </td>
           <td>automatically manage the links between the internal ColdFusion objects and links to database or writing to file or sending email/ftp</td>
         </tr>
 <tr>
           <td>3.0.1</td>
-          <td>10-Sept-2018 </td>
+          <td>30-Sept-2018 </td>
           <td>bug fixing release</td>
         </tr>
 <tr>
           <td>3.0.2</td>
-          <td>10-Sept-2018 </td>
+          <td>10-Decm-2018 </td>
           <td>bug fixing release</td>
         </tr>
 <tr>
