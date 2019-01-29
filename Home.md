@@ -563,6 +563,11 @@ The extension is published under GNU LGPL v3 open source license
           <td>26-Decm-2018 </td>
           <td>Bug fixing release</td>
         </tr>
+<tr>
+          <td>3.0.4</td>
+          <td>29-JAN-2019</td>
+          <td>Bug fixing release</td>
+        </tr>
       </tbody>
     </table>
     <p> </p>
