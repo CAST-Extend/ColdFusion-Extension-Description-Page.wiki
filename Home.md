@@ -568,6 +568,11 @@ The extension is published under GNU LGPL v3 open source license
           <td>29-JAN-2019</td>
           <td>Bug fixing release</td>
         </tr>
+<tr>
+          <td>3.0.5</td>
+          <td>22-FEB-2019</td>
+          <td>Bug fixing release</td>
+        </tr>
       </tbody>
     </table>
     <p> </p>
