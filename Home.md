@@ -561,17 +561,17 @@ The extension is published under GNU LGPL v3 open source license
 <tr>
           <td>3.0.3</td>
           <td>26-Decm-2018 </td>
-          <td>Bug fixing release</td>
+          <td>Bug fixing release:  Fixed linking between cfquery to DB- new Patters support </td>
         </tr>
 <tr>
           <td>3.0.4</td>
           <td>29-JAN-2019</td>
-          <td>Bug fixing release</td>
+          <td>Bug fixing release: Fixed linking between cfquery to DB- new Patters support </td>
         </tr>
 <tr>
           <td>3.0.5</td>
           <td>22-FEB-2019</td>
-          <td>Bug fixing release</td>
+          <td>Bug fixing release: Fixed linking between cfcomponent -> cfquery</td>
         </tr>
       </tbody>
     </table>
