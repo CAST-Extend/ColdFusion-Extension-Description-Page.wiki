@@ -573,6 +573,11 @@ The extension is published under GNU LGPL v3 open source license
           <td>22-FEB-2019</td>
           <td>Bug fixing release: Fixed linking between cfcomponent -> cfquery</td>
         </tr>
+<tr>
+          <td>3.0.6</td>
+          <td>06-MAR-2019</td>
+          <td>Bug fixing release: Fixed For Added/Deleted Objects and Snapshot failure </td>
+        </tr>
       </tbody>
     </table>
     <p> </p>
