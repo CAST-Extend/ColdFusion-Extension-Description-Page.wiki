@@ -1,6 +1,19 @@
 >Warning: The Extension described in this document is delivered as-is. This Extension is made available by CAST User Community and governed by Open Source License. Please consider all necessary steps to validate and to test the Extension in your environment before using it in production.        
 The extension is published under GNU LGPL v3 open source license
 
+>Pre-requisites: During migration From UA to Extension: Run following Queries in 3 databases:
+select METAMODEL_PURGETYPE(IdTyp)
+from Typ
+where idtyp between 2351000 and 2351999;
+
+select METAMODEL_PURGECATEGORY(IdCat)
+from Cat
+where IdCat between 2351000 and 2351999;
+
+select METAMODEL_PURGEPROPERTY(IdProp)
+from Prop
+where IdProp between 2351000 and 2351999;
+
 <div style="margin-left: 0.0px;">
   <h1 class="pagetitle">
     <ac:structured-macro ac:macro-id="b8bbe41c-8f03-448a-aa06-d5be0900ed52" ac:name="toc" ac:schema-version="1"/>
