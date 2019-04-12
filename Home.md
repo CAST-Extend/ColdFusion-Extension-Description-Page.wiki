@@ -2,15 +2,15 @@
 The extension is published under GNU LGPL v3 open source license
 
 >Pre-requisites: During migration From UA to Extension: Run following Queries in 3 databases:
-select METAMODEL_PURGETYPE(IdTyp)
+>select METAMODEL_PURGETYPE(IdTyp)
 from Typ
 where idtyp between 2351000 and 2351999;
 
-select METAMODEL_PURGECATEGORY(IdCat)
+>select METAMODEL_PURGECATEGORY(IdCat)
 from Cat
 where IdCat between 2351000 and 2351999;
 
-select METAMODEL_PURGEPROPERTY(IdProp)
+>select METAMODEL_PURGEPROPERTY(IdProp)
 from Prop
 where IdProp between 2351000 and 2351999;
 
