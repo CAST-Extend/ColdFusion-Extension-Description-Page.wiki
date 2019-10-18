@@ -591,6 +591,12 @@ where IdProp between 2351000 and 2351999;
           <td>06-MAR-2019</td>
           <td>Bug fixing release: Fixed For Added/Deleted Objects and Snapshot failure </td>
         </tr>
+
+<tr>
+          <td>3.0.7</td>
+          <td>18-Oct-2019</td>
+          <td>Bug fixing release: https://jira.castsoftware.com/browse/PSFLDEXT-892 Fixed For Issue with metric "ColdFusion: Avoid Templates with more than X Functions" </td>
+        </tr>
       </tbody>
     </table>
     <p> </p>
