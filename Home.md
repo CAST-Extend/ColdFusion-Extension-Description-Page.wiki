@@ -268,6 +268,13 @@ where IdProp between 2351000 and 2351999;
     <h2>6.4 Quality Rules</h2>
     <table class="wrapped">
       <tbody>
+      <tr>
+<td>
+    Quality Rules only related to the available artifacts in case shifting from UA to Extension
+</td>
+<td>
+</td>
+      </tr>
         <tr>
           <td>XXX</td>
           <td>
