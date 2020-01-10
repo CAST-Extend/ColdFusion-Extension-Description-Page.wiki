@@ -604,6 +604,11 @@ where IdProp between 2351000 and 2351999;
           <td>18-Oct-2019</td>
           <td>Bug fixing release: https://jira.castsoftware.com/browse/PSFLDEXT-892 Fixed For Issue with metric "ColdFusion: Avoid Templates with more than X Functions" </td>
         </tr>
+<tr>
+<td>3.0.8</td>
+          <td>10-Jan-2020</td>
+          <td>Bug fixing release: https://jira.castsoftware.com/browse/PSFLDEXT-991 Fixed For Issue Critical rules are not appearing in ED </td>
+</tr>
       </tbody>
     </table>
     <p> </p>
