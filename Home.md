@@ -188,6 +188,18 @@ where IdProp between 2351000 and 2351999;
           <td colspan="1"> </td>
           <td colspan="1">ColdFusion Http</td>
         </tr>
+		<tr>
+          <td colspan="1"> </td>
+          <td colspan="1">ColdFusion WebService</td>
+        </tr>
+		<tr>
+          <td colspan="1"> </td>
+          <td colspan="1">ColdFusion CFC</td>
+        </tr>
+		<tr>
+          <td colspan="1"> </td>
+          <td colspan="1">ColdFusion CFM</td>
+        </tr>
       </tbody>
     </table>
     <p> </p>
@@ -291,11 +303,11 @@ where IdProp between 2351000 and 2351999;
         </tr>
         <tr>
           <td>2351128</td>
-          <td>ColdFusion: Avoid Templates with a high Fan-out</td>
+          <td>ColdFusion: Avoid CFM's with a high Fan-out</td>
         </tr>
         <tr>
           <td>2351130</td>
-          <td>ColdFusion: Avoid Templates with a high Fan-in</td>
+          <td>ColdFusion: Avoid CFM's with a high Fan-in</td>
         </tr>
       </tbody>
     </table>
@@ -327,7 +339,7 @@ where IdProp between 2351000 and 2351999;
         </tr>
         <tr>
           <td>2351184</td>
-          <td>ColdFusion: Avoid Templates with high Cyclomatic Complexity</td>
+          <td>ColdFusion: Avoid CFM's with high Cyclomatic Complexity</td>
         </tr>
       </tbody>
     </table>
@@ -359,7 +371,7 @@ where IdProp between 2351000 and 2351999;
         </tr>
         <tr>
           <td>2351324</td>
-          <td>ColdFusion: Avoid unreferenced Templates</td>
+          <td>ColdFusion: Avoid unreferenced CFM's</td>
         </tr>
       </tbody>
     </table>
@@ -381,7 +393,7 @@ where IdProp between 2351000 and 2351999;
         </tr>
         <tr>
           <td>2351386</td>
-          <td>ColdFusion: Naming convention on Template</td>
+          <td>ColdFusion: Naming convention on CFM</td>
         </tr>
       </tbody>
     </table>
@@ -421,11 +433,11 @@ where IdProp between 2351000 and 2351999;
         </tr>
         <tr>
           <td>2351448</td>
-          <td>ColdFusion: Avoid undocumented Templates</td>
+          <td>ColdFusion: Avoid undocumented CFM's</td>
         </tr>
         <tr>
           <td>2351450</td>
-          <td>ColdFusion: Avoid Templates with a low comment/code ratio</td>
+          <td>ColdFusion: Avoid CFM's with a low comment/code ratio</td>
         </tr>
       </tbody>
     </table>
@@ -499,7 +511,7 @@ where IdProp between 2351000 and 2351999;
         </tr>
         <tr>
           <td>2351860</td>
-          <td>ColdFusion: Avoid Templates with more than X Functions</td>
+          <td>ColdFusion: Avoid CFM's with more than X Functions</td>
         </tr>
       </tbody>
     </table>
@@ -517,7 +529,7 @@ where IdProp between 2351000 and 2351999;
         </tr>
         <tr>
           <td>2351884</td>
-          <td>ColdFusion: Avoid Templates with more then XX Lines of Code</td>
+          <td>ColdFusion: Avoid CFM's with more then XX Lines of Code</td>
         </tr>
       </tbody>
     </table>
@@ -608,6 +620,11 @@ where IdProp between 2351000 and 2351999;
 <td>3.0.8</td>
           <td>10-Jan-2020</td>
           <td>Bug fixing release: https://jira.castsoftware.com/browse/PSFLDEXT-991 Fixed For Issue Critical rules are not appearing in ED </td>
+</tr>
+<tr>
+<td>3.0.9</td>
+          <td>7-Jan-2021</td>
+          <td>Bug fixing release: https://jira.castsoftware.com/browse/PSFLDEXT-1014 Fixed For Issues causing rules not appearing in ED </td>
 </tr>
       </tbody>
     </table>
