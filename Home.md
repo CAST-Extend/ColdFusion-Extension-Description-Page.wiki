@@ -626,6 +626,16 @@ where IdProp between 2351000 and 2351999;
           <td>7-Jan-2021</td>
           <td>Bug fixing release: https://jira.castsoftware.com/browse/PSFLDEXT-1014 Fixed For Issues causing rules not appearing in ED </td>
 </tr>
+<tr>
+<td>3.0.10</td>
+          <td>27-May-2021</td>
+          <td>Bug fixing release: Version 3.0.7 fixed for issue with modified ColdFusion CFC and ColdFusion CFM objects having the status "Unchanged"</td>
+</tr>
+<tr>
+<td>4.0.0</td>
+          <td>27-May-2021</td>
+          <td>Version 3.0.9 promoted to new major version since rules were removed and some links are not created anymore in this version. Fixed for issue with modified ColdFusion CFC and ColdFusion CFM objects having the status "Unchanged"</td>
+</tr>
       </tbody>
     </table>
     <p> </p>
