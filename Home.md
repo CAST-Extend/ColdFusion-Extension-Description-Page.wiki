@@ -631,6 +631,10 @@ where IdProp between 2351000 and 2351999;
           <td>27-May-2021</td>
           <td>Bug fixing release: Version 3.0.7 fixed for issue with modified ColdFusion CFC and ColdFusion CFM objects having the status "Unchanged"</td>
 </tr>
+<td>3.0.11</td>
+          <td>24-Sep-2021</td>
+          <td>Bug fixing release: fix a bug where the extension runs in non-ColdFusion analysis units.</td>
+</tr>
 <tr>
 <td>4.0.0</td>
           <td>27-May-2021</td>
