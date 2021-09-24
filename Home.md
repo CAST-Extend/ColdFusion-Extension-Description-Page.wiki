@@ -636,6 +636,11 @@ where IdProp between 2351000 and 2351999;
           <td>27-May-2021</td>
           <td>Version 3.0.9 promoted to new major version since rules were removed and some links are not created anymore in this version. Fixed for issue with modified ColdFusion CFC and ColdFusion CFM objects having the status "Unchanged"</td>
 </tr>
+<tr>
+<td>4.0.1</td>
+          <td>24-Sep-2021</td>
+          <td>Bug fixing release: fix a bug where the extension runs in non-ColdFusion analysis units.</td>
+</tr>
       </tbody>
     </table>
     <p> </p>
