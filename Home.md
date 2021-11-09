@@ -1,7 +1,7 @@
 >Warning: The Extension described in this document is delivered as-is. This Extension is made available by CAST User Community and governed by Open Source License. Please consider all necessary steps to validate and to test the Extension in your environment before using it in production.        
 The extension is published under GNU LGPL v3 open source license
 
->Pre-requisites: During migration From UA to Extension: Run following Queries in 3 databases:
+>Pre-requisites: When migrating from version 2.2.1 or older to version 3.0.0 or newer, run the following queries in 3 databases:
 >select METAMODEL_PURGETYPE(IdTyp)
 from Typ
 where idtyp between 2351000 and 2351999;
