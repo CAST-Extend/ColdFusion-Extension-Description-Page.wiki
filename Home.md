@@ -639,6 +639,11 @@ where IdProp between 2351000 and 2351999;
           <td>24-Sep-2021</td>
           <td>Bug fixing release: fix a bug where the extension runs in non-ColdFusion analysis units.</td>
 </tr>
+<tr>
+<td>4.0.2</td>
+          <td>18-July-2022</td>
+          <td>Bug fixing release: Performance improvements.</td>
+</tr>
       </tbody>
     </table>
     <p> </p>
