@@ -644,6 +644,11 @@ where IdProp between 2351000 and 2351999;
           <td>18-July-2022</td>
           <td>Bug fixing release: Performance improvements.</td>
 </tr>
+<tr>
+<td>4.0.3</td>
+          <td>18-July-2022</td>
+          <td>Bug fixing release: fix a bug where counting code and comment lines run in an infinite loop.</td>
+</tr>
       </tbody>
     </table>
     <p> </p>
