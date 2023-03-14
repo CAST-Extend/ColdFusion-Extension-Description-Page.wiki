@@ -649,6 +649,13 @@ where IdProp between 2351000 and 2351999;
           <td>27-July-2022</td>
           <td>Bug fixing release: fix a bug where counting code and comment lines run in an infinite loop.</td>
 </tr>
+<tr>
+<td>4.0.4</td>
+          <td>14-March-2023</td>
+          <td>Bug fixing release: 
+- fix a bug where the analysis of emty files failed;
+- Removed the creation of links based on Reference Patterns. It does not create valid links and it takes time.</td>
+</tr>
       </tbody>
     </table>
     <p> </p>
