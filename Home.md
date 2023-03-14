@@ -653,8 +653,10 @@ where IdProp between 2351000 and 2351999;
 <td>4.0.4</td>
           <td>14-March-2023</td>
           <td>Bug fixing release: 
-- fix a bug where the analysis of emty files failed;
-- Removed the creation of links based on Reference Patterns. It does not create valid links and it takes time.</td>
+          <ul>
+          <li>fix a bug where the analysis of emty files failed;<li/>
+          <li>Removed the creation of links based on Reference Patterns. It does not create valid links and it takes time.>li/>
+          <ul/></td>
 </tr>
       </tbody>
     </table>
