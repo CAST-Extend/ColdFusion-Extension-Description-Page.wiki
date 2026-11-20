@@ -657,6 +657,12 @@ where IdProp between 2351000 and 2351999;
           <li>fix a bug where the analysis of empty files failed;</li>
           <li>Removed the creation of links based on Reference Patterns. It does not create valid links and it takes time.</li>
           </ul></td>
+<td>4.0.5</td>
+          <td>20-November-2026</td>
+          <td>Auto discovery: 
+          <ul>
+          <li>Auto discovery;</li>
+          </ul></td>
 </tr>
       </tbody>
     </table>
