@@ -146,7 +146,7 @@ _To be added._
 
 # 8. Analysis strategy
 
-- AIA should manually create an AU.
+- ColdFusion AU will be automatically created.
 - Upon analysis, there are 2 logs to look at:
   1. Universal Analyzer log
   2. Application extensions log
