@@ -174,3 +174,4 @@ _To be added._
 | 4.0.3 | 27-Jul-2022 | Bug fixing release: fix a bug where counting code and comment lines ran in an infinite loop |
 | 4.0.4 | 14-Mar-2023 | Bug fixing release:<br>- fix a bug where the analysis of empty files failed<br>- removed the creation of links based on Reference Patterns (it did not create valid links and took time) |
 | 4.0.5 | 20-Nov-2026 | Auto discovery |
+| 4.0.6 | 26-Nov-2026 | Updated Auto discovery |
